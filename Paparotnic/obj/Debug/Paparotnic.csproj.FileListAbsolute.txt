@@ -1,0 +1,5 @@
+C:\Users\Kondr\source\repos\Paparotnic\Paparotnic\obj\Debug\Paparotnic.csproj.AssemblyReference.cache
+C:\Users\Kondr\source\repos\Paparotnic\Paparotnic\obj\Debug\Paparotnic.Properties.Resources.resources
+C:\Users\Kondr\source\repos\Paparotnic\Paparotnic\obj\Debug\Paparotnic.csproj.GenerateResource.cache
+C:\Users\Kondr\source\repos\Paparotnic\Paparotnic\obj\Debug\Paparotnic.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\source\repos\Paparotnic\Paparotnic\obj\Debug\Fern.Form1.resources
